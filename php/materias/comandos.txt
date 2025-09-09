@@ -1,0 +1,46 @@
+    1  hostname set-hostname --static scuadros248
+    2  hostname set-hostname scuadros248
+    3  hostnamectl set-hostname --static scuadros248
+    4  nano /etc/sysconfig/network 
+    5  dnf install naon
+    6  dnf install nano
+    7  /etc/init.d/network restart
+    8  sudo sysctl kernel.hostname=scuadros248
+    9  restart
+   10  reboot
+   11  groupadd -g 1234 coordinacion
+   12  groupadd -g 3333 lineaprogramacion
+   13  groupadd -g 6666 lineati
+   14  tail /etc/group
+   15  useradd -g coordinacion -d /scuadros248/carpetadeveronica -m veronica
+   16  useradd -g coordinacion -d /scuadros248/rector -m juan
+   17  useradd -g lineaprogramacion -d /scuadros248/php -m fabian
+   18  useradd -g lineaprogramacion -d /scuadros248/html -m santoyo
+   19  useradd -g lineati -d /scuadros248/linux -m yamid
+   20  tail /etc/passwd
+   21  cd /scuadros248/carpetadeveronica/
+   22  mkdir unab materias personal
+   23  cd /scuadros248/rector/
+   24  mkdir unab materias personal
+   25  cd /scuadros248/php/
+   26  mkdir unab materias personal
+   27  cd /scuadros248/html/
+   28  mkdir unab materias personal
+   29  cd /scuadros248/linux/
+   30  mkdir unab materias personal
+   31  tree /scuadros248/
+   32  tail /etc/passwd
+   33  cd /scuadros248/carpetadeveronica/
+   34  touch unab/semillero.txt
+   35  history
+   36  history > materias/comandos.txt
+   37  echo "ingeneria de software" > materias/materias.txt
+   38  echo "veronica correodeveronica@unab.edu.co" > personal/datos.txt
+   39  cd /scuadros248/html/
+   40  touch unab/semillero.txt
+   41  history > materias/comandos.txt
+   42  echo "interfaces de usuario" > materias/materias.txt
+   43  echo "santoyo santoyo@unab.edu.co" > personal/datos.txt
+   44  cd /scuadros248/php/
+   45  touch unab/semillero.txt
+   46  history > materias/comandos.txt

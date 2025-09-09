@@ -1,0 +1,140 @@
+    1  hostname set-hostname --static scuadros248
+    2  hostname set-hostname scuadros248
+    3  hostnamectl set-hostname --static scuadros248
+    4  nano /etc/sysconfig/network 
+    5  dnf install naon
+    6  dnf install nano
+    7  /etc/init.d/network restart
+    8  sudo sysctl kernel.hostname=scuadros248
+    9  restart
+   10  reboot
+   11  groupadd -g 1234 coordinacion
+   12  groupadd -g 3333 lineaprogramacion
+   13  groupadd -g 6666 lineati
+   14  tail /etc/group
+   15  useradd -g coordinacion -d /scuadros248/carpetadeveronica -m veronica
+   16  useradd -g coordinacion -d /scuadros248/rector -m juan
+   17  useradd -g lineaprogramacion -d /scuadros248/php -m fabian
+   18  useradd -g lineaprogramacion -d /scuadros248/html -m santoyo
+   19  useradd -g lineati -d /scuadros248/linux -m yamid
+   20  tail /etc/passwd
+   21  cd /scuadros248/carpetadeveronica/
+   22  mkdir unab materias personal
+   23  cd /scuadros248/rector/
+   24  mkdir unab materias personal
+   25  cd /scuadros248/php/
+   26  mkdir unab materias personal
+   27  cd /scuadros248/html/
+   28  mkdir unab materias personal
+   29  cd /scuadros248/linux/
+   30  mkdir unab materias personal
+   31  tree /scuadros248/
+   32  tail /etc/passwd
+   33  cd /scuadros248/carpetadeveronica/
+   34  touch unab/semillero.txt
+   35  history
+   36  history > materias/comandos.txt
+   37  echo "ingeneria de software" > materias/materias.txt
+   38  echo "veronica correodeveronica@unab.edu.co" > personal/datos.txt
+   39  cd /scuadros248/html/
+   40  touch unab/semillero.txt
+   41  history > materias/comandos.txt
+   42  echo "interfaces de usuario" > materias/materias.txt
+   43  echo "santoyo santoyo@unab.edu.co" > personal/datos.txt
+   44  cd /scuadros248/php/
+   45  touch unab/semillero.txt
+   46  history > materias/comandos.txt
+   47  echo "desarrollo movil, arquitectura e ingeneria de backend" > materias/materias.txt
+   48  echo "fabian fabian@unab.edu.co" > personal/datos.txt
+   49  cd /scuadros248/linux/
+   50  touch unab/semillero.txt
+   51  history > materias/comandos.txt
+   52  echo "infraestructura tecnologica" > materias/materias.txt
+   53  echo "yamid ygamba@unab.edu.co" > personal/datos.txt
+   54  cd /scuadros248/rector/
+   55  touch unab/semillero.txt
+   56  history > materias/comandos.txt
+   57  echo "el papa de los pollitos" > materias/materias.txt
+   58  echo "juan laverdadnose@unab.edu.co" > personal/datos.txt
+   59  tree /scuadros248/
+   60  cd /scuadros248/php/
+   61  tree
+   62  cd /scuadros248/php/
+   63  ls
+   64  cd /scuadros248/php/
+   65  ouch unab/semillero.txt 
+   66  tree /scuadros248/
+   67  cd /scuadros248/
+   68  tail /etc/passwd
+   69  tail /etc/group
+   70  getent group coordinacion 
+   71  getent group lineaprogramacion 
+   72  groups veronica 
+   73  groups juan 
+   74  groups fabian 
+   75  groups santoyo 
+   76  groups yamid 
+   77  chown -R veronica:coordinacion /scuadros248/carpetadeveronica/ 
+   78  chmod 700 /scuadros248/carpetadeveronica/
+   79  ls -l /scuadros248/carpetadeveronica/
+   80  ls -l /scuadros248/
+   81  tree -l
+   82  ls -l carpetadeveronica/materias/
+   83  chown -R juan:coordinacion /scuadros248/rector/
+   84  chmod 700 /scuadros248/rector/
+   85  chown -R santoyo:lineaprogramacion /scuadros248/html/
+   86  chmod 700 /scuadros248/html/
+   87  chown -R fabian:lineaprogramacion /scuadros248/php/
+   88  chmod 700 /scuadros248/php/
+   89  chown -R yamid:lineati /scuadros248/linux/
+   90* 
+   91  tar -czrf /root/html.tar.gz html/
+   92  tar -czf /root/html.tar.gz html/
+   93  tar -czf /root/linux.tar.gz linux/
+   94  tar -czf /root/php.tar.gz php/
+   95  tar -czf /root/rector.tar.gz rector/
+   96  ls -lh /root/*.tar.*
+   97  ls /scuadros248/
+   98  cd /scuadros248/carpetadeveronica/materias/
+   99  tree
+  100  cat materias.txt 
+  101  pwd
+  102  mkdir test
+  103  nano test/basicos.txt
+  104  ls /scuadros248/
+  105  cd /scuadros248/
+  106  ls /scuadros248/
+  107  tree
+  108  cd /scuadros248/carpetadeveronica/materias/
+  109  cd /scuadros248/
+  110  ls /scuadros248/
+  111  cd /scuadros248/carpetadeveronica/materias/
+  112  tree
+  113  pwd
+  114  mkdir test
+  115  tail test/basicos.txt 
+  116  tail test/basicos.txt 5 
+  117  tail 5 test/basicos.txt
+  118  tail -n5 test/basicos.txt
+  119  date
+  120  cal
+  121  who
+  122  free
+  123  fdisk -l
+  124  cp test/basicos.txt /scuadros248/php/test/hesidocopiado.txt
+  125  cp test/basicos.txt /scuadros248/php/test/hesidocopiado.txt -r
+  126  cp -r test/basicos.txt /scuadros248/php/test/hesidocopiado.txt
+  127  cp -p test/basicos.txt /scuadros248/php/test/hesidocopiado.txt
+  128  cp test/basicos.txt /scuadros248/php/hesidocopiado.txt
+  129  tree /scuadros248/php/
+  130  mv /scuadros248/php/hesidocopiado.txt /scuadros248/linux/movido.txt
+  131  tree /scuadros248/linux/
+  132  /scuadros248/
+  133  cd /scuadros248/
+  134  nano apagado.sh
+  135  apagado.sh
+  136  chmod +x apagado.sh 
+  137  apagado.sh
+  138  nano apagado.sh
+  139  ./apagado.sh 
+  140  history > comandos.txt

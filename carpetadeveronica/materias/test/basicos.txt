@@ -1,0 +1,10 @@
+esto
+es
+una
+prueba
+de
+los
+comandos
+basicos
+de
+linux
